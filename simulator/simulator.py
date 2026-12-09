@@ -6,7 +6,7 @@ BOOTSTRAP = os.getenv("KAFKA_BOOTSTRAP_SERVERS", "localhost:9092")
 EPS = float(os.getenv("EVENTS_PER_SECOND", "5"))
 USERS = [f"user-{i:02d}" for i in range(1, 21)] 
 DEVICES = {u: f"laptop-{i:02d}" for i, u in enumerate(USERS, 1)}
-IPS = [f"10.0.0.{i}" for i in range(10, 40)] #there parser will break if u use other subnet ips
+IPS = [f"10.0.0.{i}" for i in range(10, 40)] #there parser will break if u use other subnet ips: TBF
 COUNTRIES = ["DE", "DE", "DE", "FR", "NL"]
 
 def producer():
